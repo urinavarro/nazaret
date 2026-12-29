@@ -1,5 +1,5 @@
 // Red primero y copia guardada si no hay conexión
-const C='nazaret-4',F=['./','index.html','lecturas.json','novedades.json','manifest.webmanifest','icono-192.png'];
+const C='nazaret-5',F=['./','index.html','lecturas.json','novedades.json','manifest.webmanifest','icono-192.png'];
 addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(F)));skipWaiting()});
 addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!=C&&x.startsWith('nazaret-')).map(x=>caches.delete(x)))).then(()=>clients.claim())));
 addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!='GET'||!(u.origin==location.origin||/^fonts\.(googleapis|gstatic)\.com$/.test(u.hostname)))return;
