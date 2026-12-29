@@ -1,0 +1,451 @@
+{
+ "updated": "2026-12-29",
+ "source": "Calendario litúrgico-pastoral de la Conferencia Episcopal Española",
+ "days": {
+  "2026-12-29": {
+   "celebration": "Quinto día de la Octava de Navidad",
+   "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/29-12-2026/",
+   "readings": [
+    {
+     "name": "Primera lectura",
+     "ref": "1 Jn 2, 3-11",
+     "summary": "Quien ama a su hermano vive en la luz."
+    },
+    {
+     "name": "Salmo",
+     "ref": "Sal 95",
+     "summary": ""
+    },
+    {
+     "name": "Evangelio",
+     "ref": "Lc 2, 22-35",
+     "summary": "Simeón toma en brazos al Niño y reconoce al Salvador."
+    }
+   ]
+  },
+  "2026-12-30": {
+   "celebration": "Sexto día de la Octava de Navidad",
+   "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/30-12-2026/",
+   "readings": [
+    {
+     "name": "Primera lectura",
+     "ref": "1 Jn 2, 12-17",
+     "summary": "El mundo pasa; quien hace la voluntad de Dios permanece."
+    },
+    {
+     "name": "Salmo",
+     "ref": "Sal 95",
+     "summary": ""
+    },
+    {
+     "name": "Evangelio",
+     "ref": "Lc 2, 36-40",
+     "summary": "Ana habla del Niño a todos, y la familia vuelve a Nazaret."
+    }
+   ]
+  },
+  "2026-12-31": {
+   "celebration": "Séptimo día de la Octava de Navidad",
+   "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/31-12-2026/",
+   "readings": [
+    {
+     "name": "Primera lectura",
+     "ref": "1 Jn 2, 18-21",
+     "summary": "Una llamada a permanecer en la verdad."
+    },
+    {
+     "name": "Salmo",
+     "ref": "Sal 95",
+     "summary": ""
+    },
+    {
+     "name": "Evangelio",
+     "ref": "Jn 1, 1-18",
+     "summary": "La Palabra se hace carne y viene a vivir con nosotros."
+    }
+   ]
+  },
+  "2027-01-01": {
+   "celebration": "Santa María, Madre de Dios",
+   "url": "https://www.dominicos.org/predicacion/homilia/1-1-2027/lecturas/",
+   "readings": [
+    {
+     "name": "Primera lectura",
+     "ref": "Núm 6, 22-27",
+     "summary": "La bendición de Dios sobre su pueblo."
+    },
+    {
+     "name": "Salmo",
+     "ref": "Sal 66",
+     "summary": ""
+    },
+    {
+     "name": "Segunda lectura",
+     "ref": "Gál 4, 4-7",
+     "summary": "Dios envía a su Hijo, y nosotros recibimos la condición de hijos."
+    },
+    {
+     "name": "Evangelio",
+     "ref": "Lc 2, 16-21",
+     "summary": "Los pastores encuentran al Niño, y María guarda todo en su corazón."
+    }
+   ]
+  },
+  "2027-01-02": {
+   "celebration": "San Basilio Magno y san Gregorio Nacianceno",
+   "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/2-1-2027/",
+   "readings": [
+    {
+     "name": "Primera lectura",
+     "ref": "1 Jn 2, 22-28",
+     "summary": "Permanecer en lo que oísteis desde el principio."
+    },
+    {
+     "name": "Salmo",
+     "ref": "Sal 97",
+     "summary": ""
+    },
+    {
+     "name": "Evangelio",
+     "ref": "Jn 1, 19-28",
+     "summary": "Juan dice con claridad que él no es el Mesías."
+    }
+   ]
+  },
+  "2027-01-03": {
+   "celebration": "Segundo domingo después de Navidad",
+   "url": "https://www.dominicos.org/predicacion/homilia/3-1-2027/lecturas/",
+   "readings": [
+    {
+     "name": "Primera lectura",
+     "ref": "Eclo 24, 1-2. 8-12",
+     "summary": "La sabiduría de Dios planta su tienda entre los suyos."
+    },
+    {
+     "name": "Salmo",
+     "ref": "Sal 147",
+     "summary": ""
+    },
+    {
+     "name": "Segunda lectura",
+     "ref": "Ef 1, 3-6. 15-18",
+     "summary": "Elegidos en Cristo para ser hijos."
+    },
+    {
+     "name": "Evangelio",
+     "ref": "Jn 1, 1-18",
+     "summary": "La luz brilla en la tiniebla."
+    }
+   ]
+  },
+  "2027-01-04": {
+   "celebration": "Feria del Tiempo de Navidad",
+   "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/4-1-2027/",
+   "readings": [
+    {
+     "name": "Primera lectura",
+     "ref": "1 Jn 3, 7-10",
+     "summary": "El hijo de Dios se reconoce por cómo vive y ama."
+    },
+    {
+     "name": "Salmo",
+     "ref": "Sal 97",
+     "summary": ""
+    },
+    {
+     "name": "Evangelio",
+     "ref": "Jn 1, 35-42",
+     "summary": "Dos discípulos siguen a Jesús y se quedan con Él aquel día."
+    }
+   ]
+  },
+  "2027-01-05": {
+   "celebration": "Feria del Tiempo de Navidad",
+   "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/5-1-2027/",
+   "readings": [
+    {
+     "name": "Primera lectura",
+     "ref": "1 Jn 3, 11-21",
+     "summary": "Amar con obras."
+    },
+    {
+     "name": "Salmo",
+     "ref": "Sal 99",
+     "summary": ""
+    },
+    {
+     "name": "Evangelio",
+     "ref": "Jn 1, 43-51",
+     "summary": "Felipe lleva a Natanael hasta Jesús."
+    }
+   ]
+  },
+  "2027-01-06": {
+   "celebration": "Epifanía del Señor",
+   "url": "https://www.dominicos.org/predicacion/homilia/6-1-2027/lecturas/",
+   "readings": [
+    {
+     "name": "Primera lectura",
+     "ref": "Is 60, 1-6",
+     "summary": "La luz de Dios llega a todos los pueblos."
+    },
+    {
+     "name": "Salmo",
+     "ref": "Sal 71",
+     "summary": ""
+    },
+    {
+     "name": "Segunda lectura",
+     "ref": "Ef 3, 2-3a. 5-6",
+     "summary": "También los gentiles son herederos."
+    },
+    {
+     "name": "Evangelio",
+     "ref": "Mt 2, 1-12",
+     "summary": "Los magos siguen la estrella y adoran al Niño."
+    }
+   ]
+  },
+  "2027-01-07": {
+   "celebration": "Feria del Tiempo de Navidad",
+   "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/7-1-2027/",
+   "readings": [
+    {
+     "name": "Primera lectura",
+     "ref": "1 Jn 3, 22–4, 6",
+     "summary": "Aprender a distinguir qué viene de Dios."
+    },
+    {
+     "name": "Salmo",
+     "ref": "Sal 2",
+     "summary": ""
+    },
+    {
+     "name": "Evangelio",
+     "ref": "Mt 4, 12-17. 23-25",
+     "summary": "Jesús empieza a predicar en Galilea."
+    }
+   ]
+  },
+  "2027-01-08": {
+   "celebration": "Feria del Tiempo de Navidad",
+   "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/8-1-2027/",
+   "readings": [
+    {
+     "name": "Primera lectura",
+     "ref": "1 Jn 4, 7-10",
+     "summary": "Dios es amor y nos amó primero."
+    },
+    {
+     "name": "Salmo",
+     "ref": "Sal 71",
+     "summary": ""
+    },
+    {
+     "name": "Evangelio",
+     "ref": "Mc 6, 34-44",
+     "summary": "Jesús se compadece de la gente y multiplica los panes."
+    }
+   ]
+  },
+  "2027-01-09": {
+   "celebration": "Feria del Tiempo de Navidad",
+   "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/9-1-2027/",
+   "readings": [
+    {
+     "name": "Primera lectura",
+     "ref": "1 Jn 4, 11-18",
+     "summary": "El amor echa fuera el temor."
+    },
+    {
+     "name": "Salmo",
+     "ref": "Sal 71",
+     "summary": ""
+    },
+    {
+     "name": "Evangelio",
+     "ref": "Mc 6, 45-52",
+     "summary": "Jesús llega a la barca caminando sobre el mar."
+    }
+   ]
+  },
+  "2027-01-10": {
+   "celebration": "Bautismo del Señor",
+   "url": "https://www.dominicos.org/predicacion/homilia/10-1-2027/lecturas/",
+   "readings": [
+    {
+     "name": "Primera lectura",
+     "ref": "Is 42, 1-4. 6-7",
+     "summary": "El siervo en quien Dios se complace."
+    },
+    {
+     "name": "Salmo",
+     "ref": "Sal 28",
+     "summary": ""
+    },
+    {
+     "name": "Segunda lectura",
+     "ref": "Hch 10, 34-38",
+     "summary": "Jesús pasó haciendo el bien."
+    },
+    {
+     "name": "Evangelio",
+     "ref": "Mc 1, 7-11",
+     "summary": "El Padre llama a Jesús su Hijo amado."
+    }
+   ]
+  },
+  "2027-01-11": {
+   "celebration": "Feria, semana I del tiempo ordinario",
+   "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/11-1-2027/",
+   "readings": [
+    {
+     "name": "Primera lectura",
+     "ref": "Heb 1, 1-6",
+     "summary": "Dios nos ha hablado por el Hijo."
+    },
+    {
+     "name": "Salmo",
+     "ref": "Sal 96",
+     "summary": ""
+    },
+    {
+     "name": "Evangelio",
+     "ref": "Mc 1, 14-20",
+     "summary": "Jesús llama a unos pescadores, y lo siguen."
+    }
+   ]
+  },
+  "2027-01-12": {
+   "celebration": "Feria, semana I del tiempo ordinario",
+   "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/12-1-2027/",
+   "readings": [
+    {
+     "name": "Primera lectura",
+     "ref": "Heb 2, 5-12",
+     "summary": "Jesús no se avergüenza de llamarnos hermanos."
+    },
+    {
+     "name": "Salmo",
+     "ref": "Sal 8",
+     "summary": ""
+    },
+    {
+     "name": "Evangelio",
+     "ref": "Mc 1, 21b-28",
+     "summary": "Jesús enseña con autoridad en Cafarnaún."
+    }
+   ]
+  },
+  "2027-01-13": {
+   "celebration": "Feria, semana I del tiempo ordinario",
+   "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/13-1-2027/",
+   "readings": [
+    {
+     "name": "Primera lectura",
+     "ref": "Heb 2, 14-18",
+     "summary": "Se hizo en todo semejante a nosotros."
+    },
+    {
+     "name": "Salmo",
+     "ref": "Sal 104",
+     "summary": ""
+    },
+    {
+     "name": "Evangelio",
+     "ref": "Mc 1, 29-39",
+     "summary": "Cura a muchos y madruga para rezar."
+    }
+   ]
+  },
+  "2027-01-14": {
+   "celebration": "Feria, semana I del tiempo ordinario",
+   "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/14-1-2027/",
+   "readings": [
+    {
+     "name": "Primera lectura",
+     "ref": "Heb 3, 7-14",
+     "summary": "Animarse unos a otros mientras dura el «hoy»."
+    },
+    {
+     "name": "Salmo",
+     "ref": "Sal 94",
+     "summary": ""
+    },
+    {
+     "name": "Evangelio",
+     "ref": "Mc 1, 40-45",
+     "summary": "Jesús toca a un leproso y lo limpia."
+    }
+   ]
+  },
+  "2027-01-15": {
+   "celebration": "Feria, semana I del tiempo ordinario",
+   "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/15-1-2027/",
+   "readings": [
+    {
+     "name": "Primera lectura",
+     "ref": "Heb 4, 1-5. 11",
+     "summary": "Entrar en el descanso de Dios."
+    },
+    {
+     "name": "Salmo",
+     "ref": "Sal 77",
+     "summary": ""
+    },
+    {
+     "name": "Evangelio",
+     "ref": "Mc 2, 1-12",
+     "summary": "Cuatro amigos bajan a un paralítico por el techo."
+    }
+   ]
+  },
+  "2027-01-16": {
+   "celebration": "Feria, semana I del tiempo ordinario",
+   "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/16-1-2027/",
+   "readings": [
+    {
+     "name": "Primera lectura",
+     "ref": "Heb 4, 12-16",
+     "summary": "Acercarse con confianza a pedir ayuda."
+    },
+    {
+     "name": "Salmo",
+     "ref": "Sal 18",
+     "summary": ""
+    },
+    {
+     "name": "Evangelio",
+     "ref": "Mc 2, 13-17",
+     "summary": "Jesús llama a Leví y come con pecadores."
+    }
+   ]
+  },
+  "2027-01-17": {
+   "celebration": "Segundo domingo del tiempo ordinario",
+   "url": "https://www.dominicos.org/predicacion/homilia/17-1-2027/lecturas/",
+   "readings": [
+    {
+     "name": "Primera lectura",
+     "ref": "1 Sam 3, 3b-10. 19",
+     "summary": "Samuel aprende a escuchar a Dios."
+    },
+    {
+     "name": "Salmo",
+     "ref": "Sal 39",
+     "summary": ""
+    },
+    {
+     "name": "Segunda lectura",
+     "ref": "1 Cor 6, 13c-15a. 17-20",
+     "summary": "El cuerpo es templo del Espíritu Santo."
+    },
+    {
+     "name": "Evangelio",
+     "ref": "Jn 1, 35-42",
+     "summary": "Los primeros discípulos ven dónde vive Jesús."
+    }
+   ]
+  }
+ }
+}
