@@ -1,4 +1,4 @@
-# Nazaret
+# La Rosa
 
 Web de oración, lecturas de la Misa y plan de vida. Iniciativa personal, no es una página oficial del Opus Dei.
 
